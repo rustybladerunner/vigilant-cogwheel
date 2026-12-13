@@ -13,3 +13,5 @@ ministral-3b-finetuned*/
 *.safetensors
 *.gguf
 .env
+# Local-only creative references (see taste.example/README.md)
+taste/
